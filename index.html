@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Fermentation Speech Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-top"></div>
+    <div class="ambient ambient-bottom"></div>
+
+    <main class="phone-stage">
+      <section class="phone-frame">
+        <header class="app-header">
+          <div>
+            <p class="eyebrow">Presentation Practice</p>
+            <h1>Speech Studio</h1>
+          </div>
+        </header>
+
+        <section class="toolbar">
+          <div class="passage-switch" id="passage-switch" aria-label="パッセージ切り替え"></div>
+        </section>
+
+        <section class="content-scroll">
+          <div id="mode-content"></div>
+        </section>
+
+        <footer class="bottom-bar">
+          <div class="mode-switch bottom-mode-switch" id="mode-switch" aria-label="モード切り替え"></div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
